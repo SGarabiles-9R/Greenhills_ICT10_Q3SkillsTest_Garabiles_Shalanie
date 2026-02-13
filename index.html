@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Account Terminal</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="title">4CE55 T3RM1N4L</h1>
+
+        <!-- Sticker Images -->
+        <img src="images/sticker1.png" class="sticker sticker1">
+        <img src="images/sticker2.png" class="sticker sticker2">
+
+        <form class="form-box">
+            <input type="text" id="username" placeholder="Us3rnam3">
+            <input type="password" id="password" placeholder="Pa55w0rd">
+
+            <button type="button" py-click="checking_account">
+                Cr3at3 Acc0unt
+            </button>
+        </form>
+
+        <div id="output"></div>
+
+    </div>
+
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>

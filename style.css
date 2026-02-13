@@ -1,0 +1,90 @@
+/* Background */
+body {
+    margin: 0;
+    background-color: #0a0a0a;
+    font-family: 'Courier New', monospace;
+    color: #ff2a2a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main Container */
+.container {
+    background-color: #111;
+    padding: 40px;
+    border: 2px solid #ff0000;
+    box-shadow: 0 0 25px #ff0000;
+    position: relative;
+    width: 350px;
+    text-align: center;
+}
+
+/* Title */
+.title {
+    margin-bottom: 30px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px #ff0000;
+}
+
+/* Form Styling */
+.form-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    background: black;
+    border: 1px solid #ff0000;
+    color: #ff2a2a;
+    outline: none;
+}
+
+.form-box input:focus {
+    box-shadow: 0 0 10px #ff0000;
+}
+
+/* Button */
+.form-box button {
+    width: 95%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: black;
+    border: 2px solid #ff0000;
+    color: #ff2a2a;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-box button:hover {
+    background-color: #ff0000;
+    color: black;
+    box-shadow: 0 0 15px #ff0000;
+}
+
+/* Output */
+#output {
+    margin-top: 20px;
+    font-size: 16px;
+    min-height: 30px;
+}
+
+/* Sticker Style */
+.sticker {
+    position: absolute;
+    transform: rotate(-8deg);
+}
+
+.sticker1 {
+    top: -80px;
+    left: -40px;
+    height: 150px;
+    width: 200px;
+}
+
+.sticker2 {
+    bottom: -130px;
+    right: -200px;
+    transform: rotate(12deg);
+    height: 300px;
+    width: 430px;
+}
